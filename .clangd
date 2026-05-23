@@ -1,0 +1,36 @@
+CompileFlags:
+  Add:
+    - -xc
+    - -std=c11
+    - -Iinclude
+    - -Isrc
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+    - -Wshadow
+    - -Wno-unused-parameter
+    - -D_DEFAULT_SOURCE
+    - -D_GNU_SOURCE
+
+InlayHints:
+  Designators: true
+  Enabled: true
+  ParameterNames: true
+  DeducedTypes: true
+
+Hover:
+  ShowAKA: true
+
+Index:
+  Background: Build
+
+Diagnostics:
+  UnusedIncludes: Strict
+  ClangTidy:
+    Add: [bugprone-*, modernize-*, readability-*, performance-*]
+    Remove: [modernize-use-trailing-return-type]
+    CheckOptions:
+      readability-identifier-naming.VariableCase: snake_case
+      readability-identifier-naming.FunctionCase: snake_case
+      readability-identifier-naming.ParameterCase: snake_case
+      readability-identifier-naming.StructCase: CamelCase

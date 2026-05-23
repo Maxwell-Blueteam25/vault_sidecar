@@ -1,0 +1,8 @@
+*.o
+bw_vaultd
+secrets.dat
+*.tmp
+src/utils.c
+src/crypto
+src/socket_server
+src/socket_server.c.bak
